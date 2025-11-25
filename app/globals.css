@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fff5f7;
+  font-family: var(--font-body), "Nunito", sans-serif;
+}
+
+.heart-shape {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  background: radial-gradient(circle at 30% 30%, #ff9ab6, #ff82a5);
+  transform: rotate(45deg);
+  display: inline-block;
+  opacity: 0.25;
+  filter: blur(0.5px);
+}
+
+.heart-shape::before,
+.heart-shape::after {
+  content: "";
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  background: inherit;
+  border-radius: 50%;
+}
+
+.heart-shape::before {
+  top: -30px;
+  left: 0;
+}
+
+.heart-shape::after {
+  left: -30px;
+  top: 0;
+}
+
+.glass-card {
+  @apply rounded-3xl border border-white/60 bg-white/70 shadow-xl backdrop-blur-lg;
+}
+
+.section-heading {
+  font-family: var(--font-heading), "Playfair Display", serif;
+  @apply text-3xl sm:text-4xl font-semibold text-slate-900;
+}
+
+.section-subtext {
+  @apply text-base text-slate-600 max-w-2xl;
+}
+
+.letter-font {
+  font-family: var(--font-letter), "Dancing Script", cursive;
+}
+
